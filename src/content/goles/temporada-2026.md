@@ -164,4 +164,58 @@ goles:
   - jugador: "Javier Millán"
     equipo: san-antonio
     partido: fecha-4-madegal-vs-san-antonio
+  # Fecha 5 — Galvarino 5-0 Liceo
+  - jugador: "Brayan Jerez"
+    equipo: galvarino
+    partido: fecha-5-galvarino-vs-liceo
+  - jugador: "Brayan Jerez"
+    equipo: galvarino
+    partido: fecha-5-galvarino-vs-liceo
+  - jugador: "Miguel Neira"
+    equipo: galvarino
+    partido: fecha-5-galvarino-vs-liceo
+  - jugador: "Bastián Avendaño"
+    equipo: galvarino
+    partido: fecha-5-galvarino-vs-liceo
+  - jugador: "Diego Salgado"
+    equipo: galvarino
+    partido: fecha-5-galvarino-vs-liceo
+  # Fecha 5 — San Antonio 2-3 Construcción
+  - jugador: "Marcelo Ríos"
+    equipo: san-antonio
+    partido: fecha-5-san-antonio-vs-construccion
+  - jugador: "Marcelo Ríos"
+    equipo: san-antonio
+    partido: fecha-5-san-antonio-vs-construccion
+  - jugador: "David Cayunao"
+    equipo: construccion
+    partido: fecha-5-san-antonio-vs-construccion
+  - jugador: "Alejandro Novoa"
+    equipo: construccion
+    partido: fecha-5-san-antonio-vs-construccion
+  - jugador: "Alejandro Novoa"
+    equipo: construccion
+    partido: fecha-5-san-antonio-vs-construccion
+  # Fecha 5 — Centenario 5-2 Madegal
+  - jugador: "Matías Naín"
+    equipo: centenario
+    partido: fecha-5-centenario-vs-madegal
+  - jugador: "Ronald Jerez"
+    equipo: centenario
+    partido: fecha-5-centenario-vs-madegal
+  - jugador: "Ronald Jerez"
+    equipo: centenario
+    partido: fecha-5-centenario-vs-madegal
+  - jugador: "Cristóbal López"
+    equipo: centenario
+    partido: fecha-5-centenario-vs-madegal
+  - jugador: "Claudio Aguayo"
+    equipo: centenario
+    partido: fecha-5-centenario-vs-madegal
+  - jugador: "Diego Bahamondes"
+    equipo: madegal
+    partido: fecha-5-centenario-vs-madegal
+  - jugador: "César Neira"
+    equipo: madegal
+    partido: fecha-5-centenario-vs-madegal
 ---
