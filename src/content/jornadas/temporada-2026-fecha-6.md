@@ -5,12 +5,12 @@ nombre: "Fecha 6"
 fecha_inicio: "2026-12-06"
 fecha_fin: "2026-12-06"
 partidos:
-  - slug: fecha-6-construccion-vs-liceo
+  - slug: fecha-6-centenario-vs-san-antonio
     fecha: "2026-12-06"
     hora: "16:00"
     cancha: "Estadio Municipal Galvarino"
-    equipo1: construccion
-    equipo2: liceo
+    equipo1: centenario
+    equipo2: san-antonio
     goles1: null
     goles2: null
     estado: programado
@@ -23,12 +23,12 @@ partidos:
     goles1: null
     goles2: null
     estado: programado
-  - slug: fecha-6-centenario-vs-san-antonio
+  - slug: fecha-6-construccion-vs-liceo
     fecha: "2026-12-06"
     hora: "20:00"
     cancha: "Estadio Municipal Galvarino"
-    equipo1: centenario
-    equipo2: san-antonio
+    equipo1: construccion
+    equipo2: liceo
     goles1: null
     goles2: null
     estado: programado
