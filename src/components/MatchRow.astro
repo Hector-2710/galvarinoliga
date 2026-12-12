@@ -22,7 +22,9 @@ const fecha = new Intl.DateTimeFormat('es-CL', {
 const marcador =
 	partido.estado === 'finalizado' && partido.goles1 !== null && partido.goles2 !== null
 		? `${partido.goles1} – ${partido.goles2}`
-		: 'vs';
+		: partido.estado === 'anulado'
+			? '—'
+			: 'vs';
 ---
 
 <Etiqueta
@@ -48,6 +50,14 @@ const marcador =
 		{conFecha && <span>{fecha}</span>}
 		<span>{partido.cancha}</span>
 	</span>
+
+	{partido.estado === 'pendiente' && (
+		<span class="fila__aviso">En espera de decisión</span>
+	)}
+
+	{partido.estado === 'anulado' && (
+		<span class:list={['fila__aviso', 'fila__aviso--anulado']}>Partido anulado · sin puntos</span>
+	)}
 </Etiqueta>
 
 <style>
@@ -121,6 +131,21 @@ const marcador =
 		opacity: 0.75;
 	}
 
+	.fila__aviso {
+		grid-column: 1 / -1;
+		justify-self: center;
+		font-family: var(--font-body);
+		font-size: 0.7rem;
+		font-weight: 600;
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+		color: var(--color-primary-light);
+	}
+
+	.fila__aviso--anulado {
+		color: var(--color-secondary);
+	}
+
 	.fila--destacada {
 		--escudo-size: 64px;
 		padding: var(--spacing-lg) 0;
@@ -154,6 +179,10 @@ const marcador =
 		}
 
 		.fila__nota {
+			font-size: 0.8rem;
+		}
+
+		.fila__aviso {
 			font-size: 0.8rem;
 		}
 

@@ -36,7 +36,7 @@ export interface Partido {
 	equipo2: Equipo;
 	goles1: number | null;
 	goles2: number | null;
-	estado: 'programado' | 'finalizado';
+	estado: 'programado' | 'finalizado' | 'pendiente' | 'anulado';
 }
 
 export interface Jornada {

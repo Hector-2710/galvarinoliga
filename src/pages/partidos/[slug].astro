@@ -34,6 +34,20 @@ const fecha = new Intl.DateTimeFormat('es-CL', {
 	month: 'long',
 	year: 'numeric',
 }).format(new Date(`${partido.fecha}T12:00:00`));
+
+const estadoTexto = {
+	programado: 'Programado',
+	finalizado: 'Finalizado',
+	pendiente: 'En espera de decisión',
+	anulado: 'Anulado · sin puntos',
+}[partido.estado];
+
+const mensajeSinGoles =
+	partido.estado === 'anulado'
+		? 'Partido anulado: no se registran goles ni puntos.'
+		: partido.estado === 'pendiente'
+			? 'Pendiente de decisión.'
+			: 'Sin goles registrados.';
 ---
 
 <Layout>
@@ -66,6 +80,10 @@ const fecha = new Intl.DateTimeFormat('es-CL', {
 							<dt>Cancha</dt>
 							<dd>{partido.cancha}</dd>
 						</div>
+						<div>
+							<dt>Estado</dt>
+							<dd>{estadoTexto}</dd>
+						</div>
 					</dl>
 				</div>
 
@@ -73,7 +91,7 @@ const fecha = new Intl.DateTimeFormat('es-CL', {
 					<h2 class="bloque__titulo">Goles de {equipo1.nombre}</h2>
 					{
 						golesEquipo1.length === 0 ? (
-							<p class="vacio">Sin goles registrados.</p>
+							<p class="vacio">{mensajeSinGoles}</p>
 						) : (
 							<ul class="goleadores">
 								{golesEquipo1.map((jugador) => (
@@ -88,7 +106,7 @@ const fecha = new Intl.DateTimeFormat('es-CL', {
 					<h2 class="bloque__titulo">Goles de {equipo2.nombre}</h2>
 					{
 						golesEquipo2.length === 0 ? (
-							<p class="vacio">Sin goles registrados.</p>
+							<p class="vacio">{mensajeSinGoles}</p>
 						) : (
 							<ul class="goleadores">
 								{golesEquipo2.map((jugador) => (
