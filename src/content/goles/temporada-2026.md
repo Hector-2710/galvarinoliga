@@ -218,4 +218,33 @@ goles:
   - jugador: "César Neira"
     equipo: madegal
     partido: fecha-5-centenario-vs-madegal
+  # Fecha 6 — Construcción 3-2 Liceo
+  - jugador: "Alejandro Novoa"
+    equipo: construccion
+    partido: fecha-6-construccion-vs-liceo
+  - jugador: "Alejandro Novoa"
+    equipo: construccion
+    partido: fecha-6-construccion-vs-liceo
+  - jugador: "Felipe Calderón"
+    equipo: construccion
+    partido: fecha-6-construccion-vs-liceo
+  - jugador: "Bernardo Méndez"
+    equipo: liceo
+    partido: fecha-6-construccion-vs-liceo
+  - jugador: "Roberto Barra"
+    equipo: liceo
+    partido: fecha-6-construccion-vs-liceo
+  # Fecha 6 — Centenario 3-1 San Antonio
+  - jugador: "Ronald Jerez"
+    equipo: centenario
+    partido: fecha-6-centenario-vs-san-antonio
+  - jugador: "Matías Parada"
+    equipo: centenario
+    partido: fecha-6-centenario-vs-san-antonio
+  - jugador: "Sebastián Morales"
+    equipo: centenario
+    partido: fecha-6-centenario-vs-san-antonio
+  - jugador: "Eric Medina"
+    equipo: san-antonio
+    partido: fecha-6-centenario-vs-san-antonio
 ---
