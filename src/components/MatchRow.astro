@@ -19,6 +19,8 @@ const fecha = new Intl.DateTimeFormat('es-CL', {
 	month: 'short',
 }).format(new Date(`${partido.fecha}T12:00:00`));
 
+const hora = /^\d{1,2}:\d{2}/.test(partido.hora) ? partido.hora.slice(0, 5) : partido.hora;
+
 const marcador =
 	partido.estado === 'finalizado' && partido.goles1 !== null && partido.goles2 !== null
 		? `${partido.goles1} – ${partido.goles2}`
@@ -38,7 +40,7 @@ const marcador =
 
 	<span class="fila__centro">
 		<span class="fila__marcador">{marcador}</span>
-		<span class="fila__hora">{partido.hora.slice(0, 5)}</span>
+		<span class="fila__hora">{hora}</span>
 	</span>
 
 	<span class="fila__equipo">
@@ -50,6 +52,10 @@ const marcador =
 		{conFecha && <span>{fecha}</span>}
 		<span>{partido.cancha}</span>
 	</span>
+
+	{partido.nota && (
+		<span class="fila__aviso">{partido.nota}</span>
+	)}
 
 	{partido.estado === 'pendiente' && (
 		<span class="fila__aviso">En espera de decisión</span>

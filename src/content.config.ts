@@ -74,6 +74,7 @@ const partido = z.object({
 	goles1: z.number().int().min(0).nullable().default(null),
 	goles2: z.number().int().min(0).nullable().default(null),
 	estado: z.enum(['programado', 'finalizado', 'pendiente', 'anulado']),
+	nota: z.string().optional(),
 });
 
 const jornadas = defineCollection({
