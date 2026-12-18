@@ -16,6 +16,7 @@
 		"astro": "astro",
 		"test": "vitest run",
 		"test:watch": "vitest",
+		"test:coverage": "vitest run --coverage --coverage.reporter=lcov --coverage.reporter=text",
 		"test:smoke": "node scripts/smoke.mjs",
 		"lint": "biome check .",
 		"format": "biome check --write .",
@@ -27,6 +28,7 @@
 	"devDependencies": {
 		"@astrojs/check": "^0.9.12",
 		"@biomejs/biome": "^2.6.11",
+		"@vitest/coverage-v8": "^5.1.2",
 		"lefthook": "^2.3.3",
 		"typescript": "^6.0.3",
 		"vitest": "^5.1.2",
