@@ -5,21 +5,21 @@ nombre: "Fecha 8"
 fecha_inicio: "2026-12-20"
 fecha_fin: "2026-12-20"
 partidos:
-  - slug: fecha-8-madegal-vs-construccion
+  - slug: fecha-8-construccion-vs-madegal
     fecha: "2026-12-20"
     hora: "16:00"
     cancha: "Estadio Municipal Galvarino"
-    equipo1: madegal
-    equipo2: construccion
+    equipo1: construccion
+    equipo2: madegal
     goles1: null
     goles2: null
     estado: programado
-  - slug: fecha-8-liceo-vs-san-antonio
+  - slug: fecha-8-san-antonio-vs-liceo
     fecha: "2026-12-20"
     hora: "18:00"
     cancha: "Estadio Municipal Galvarino"
-    equipo1: liceo
-    equipo2: san-antonio
+    equipo1: san-antonio
+    equipo2: liceo
     goles1: null
     goles2: null
     estado: programado
