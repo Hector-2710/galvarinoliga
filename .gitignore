@@ -34,3 +34,7 @@ AGENTS.md
 
 # pnpm store (local cache)
 .pnpm-store/
+
+# SonarQube & Vitest coverage
+coverage/
+.scannerwork/

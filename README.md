@@ -2,6 +2,12 @@
 
 # Galvarino Liga Fútbol
 
+![Node](https://img.shields.io/badge/node-%3E%3D22.23.4-339933?logo=node.js&logoColor=white)
+![Astro](https://img.shields.io/badge/astro-7.x-BC52EE?logo=astro&logoColor=white)
+![Biome](https://img.shields.io/badge/lint-biome-60A5FA?logo=biome&logoColor=white)
+
+> Documentación técnica: [Arquitectura y ADRs](docs/arquitectura.md) · [Guía de contribución](CONTRIBUTING.md) · [Seguridad](SECURITY.md)
+
 The official site of the amateur football league of **Galvarino**, a commune in Chile’s Araucanía Region.
 
 This is where the community follows the championship: fixtures, results, standings, clubs, and goal scorers — updated as the season unfolds.

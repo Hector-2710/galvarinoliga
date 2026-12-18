@@ -9,7 +9,7 @@
  * Uso: pnpm validar
  */
 
-import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parse } from 'yaml';
 
@@ -37,7 +37,11 @@ function leerColeccion(nombre) {
 				return null;
 			}
 			try {
-				return { archivo: `${nombre}/${archivo}`, id: archivo.replace(/\.md$/, ''), data: parse(match[1]) ?? {} };
+				return {
+					archivo: `${nombre}/${archivo}`,
+					id: archivo.replace(/\.md$/, ''),
+					data: parse(match[1]) ?? {},
+				};
 			} catch (e) {
 				error(`${nombre}/${archivo}: YAML inválido (${e.message})`);
 				return null;
@@ -89,21 +93,27 @@ for (const jornada of jornadas) {
 
 	for (const partido of partidos) {
 		if (partidosPorSlug.has(partido.slug)) {
-			error(`${jornada.archivo}: el slug de partido "${partido.slug}" ya existe en ${partidosPorSlug.get(partido.slug).archivo}`);
+			error(
+				`${jornada.archivo}: el slug de partido "${partido.slug}" ya existe en ${partidosPorSlug.get(partido.slug).archivo}`,
+			);
 			continue;
 		}
 		partidosPorSlug.set(partido.slug, { ...partido, jornada, temporada });
 
 		for (const lado of ['equipo1', 'equipo2']) {
 			if (!equiposPorSlug.has(partido[lado])) {
-				error(`${jornada.archivo}: el partido "${partido.slug}" tiene ${lado} "${partido[lado]}" que no existe`);
+				error(
+					`${jornada.archivo}: el partido "${partido.slug}" tiene ${lado} "${partido[lado]}" que no existe`,
+				);
 			}
 		}
 		if (partido.equipo1 === partido.equipo2) {
 			error(`${jornada.archivo}: el partido "${partido.slug}" enfrenta al mismo club dos veces`);
 		}
 		if (partido.estado === 'finalizado' && (partido.goles1 === null || partido.goles2 === null)) {
-			error(`${jornada.archivo}: el partido "${partido.slug}" está finalizado pero no tiene marcador`);
+			error(
+				`${jornada.archivo}: el partido "${partido.slug}" está finalizado pero no tiene marcador`,
+			);
 		}
 	}
 }
@@ -120,11 +130,15 @@ for (const archivo of goles) {
 	for (const gol of lista) {
 		const partido = partidosPorSlug.get(gol.partido);
 		if (!partido) {
-			error(`${archivo.archivo}: el gol de "${gol.jugador}" apunta al partido inexistente "${gol.partido}"`);
+			error(
+				`${archivo.archivo}: el gol de "${gol.jugador}" apunta al partido inexistente "${gol.partido}"`,
+			);
 			continue;
 		}
 		if (!equiposPorSlug.has(gol.equipo)) {
-			error(`${archivo.archivo}: el gol de "${gol.jugador}" apunta al club inexistente "${gol.equipo}"`);
+			error(
+				`${archivo.archivo}: el gol de "${gol.jugador}" apunta al club inexistente "${gol.equipo}"`,
+			);
 			continue;
 		}
 		if (partido.equipo1 !== gol.equipo && partido.equipo2 !== gol.equipo) {
@@ -133,7 +147,9 @@ for (const archivo of goles) {
 			);
 		}
 		if (partido.estado !== 'finalizado') {
-			aviso(`${archivo.archivo}: hay un gol de "${gol.jugador}" en el partido "${gol.partido}", que no está finalizado`);
+			aviso(
+				`${archivo.archivo}: hay un gol de "${gol.jugador}" en el partido "${gol.partido}", que no está finalizado`,
+			);
 		}
 		const clave = `${gol.partido}|${gol.equipo}`;
 		golesPorPartido.set(clave, (golesPorPartido.get(clave) ?? 0) + 1);
@@ -194,7 +210,9 @@ for (const [equipo, nombres] of nombresPorEquipo) {
 		for (let j = i + 1; j < lista.length; j++) {
 			const [a, b] = [lista[i][0], lista[j][0]];
 			if (distancia(a, b) <= 2) {
-				aviso(`goleadores de ${equipo}: "${lista[i][1]}" y "${lista[j][1]}" podrían ser el mismo jugador`);
+				aviso(
+					`goleadores de ${equipo}: "${lista[i][1]}" y "${lista[j][1]}" podrían ser el mismo jugador`,
+				);
 			}
 		}
 	}
@@ -206,7 +224,9 @@ for (const errorTexto of errores) console.error(`error  ${errorTexto}`);
 
 const resumen = `${equipos.length} clubes, ${temporadas.length} temporada(s), ${jornadas.length} fechas, ${partidosPorSlug.size} partidos`;
 if (errores.length > 0) {
-	console.error(`\nContenido inválido: ${errores.length} error(es), ${avisos.length} aviso(s). ${resumen}.`);
+	console.error(
+		`\nContenido inválido: ${errores.length} error(es), ${avisos.length} aviso(s). ${resumen}.`,
+	);
 	process.exit(1);
 }
 console.log(`Contenido válido: ${avisos.length} aviso(s). ${resumen}.`);

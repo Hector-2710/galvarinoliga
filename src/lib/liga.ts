@@ -37,6 +37,7 @@ export interface Partido {
 	goles1: number | null;
 	goles2: number | null;
 	estado: 'programado' | 'finalizado' | 'pendiente' | 'anulado';
+	nota?: string;
 }
 
 export interface Jornada {
@@ -128,7 +129,8 @@ async function cargar(): Promise<Dataset> {
 		return equipo;
 	};
 
-	const temporadaEntry = temporadasEntries.find((entry) => entry.data.activa) ?? temporadasEntries[0];
+	const temporadaEntry =
+		temporadasEntries.find((entry) => entry.data.activa) ?? temporadasEntries[0];
 	if (!temporadaEntry) {
 		errorContenido('no hay ninguna temporada en src/content/temporadas/');
 	}
@@ -156,6 +158,7 @@ async function cargar(): Promise<Dataset> {
 					goles1: partido.goles1,
 					goles2: partido.goles2,
 					estado: partido.estado,
+					nota: partido.nota,
 				}))
 				.sort((a, b) => a.fecha.localeCompare(b.fecha) || a.hora.localeCompare(b.hora)),
 		}));
@@ -222,13 +225,27 @@ export async function getProximosPartidos(limite = 5): Promise<Partido[]> {
 /**
  * Partidos programados de la próxima fecha.
  *
- * Toma la primera jornada (por número) que todavía tiene partidos por jugar y
- * devuelve solo esos partidos, sin mezclar los de la fecha siguiente.
+ * Elige la jornada cuya fecha programada más cercana sea la próxima en el
+ * calendario (evita que un partido reprogramado de una fecha anterior "tape" a
+ * la siguiente). Devuelve solo los partidos programados de esa jornada.
  */
 export async function getProximosPartidosDeFecha(): Promise<Partido[]> {
 	const { jornadas } = await cargar();
-	const jornada = jornadas.find((j) => j.partidos.some((partido) => partido.estado === 'programado'));
-	return jornada?.partidos.filter((partido) => partido.estado === 'programado') ?? [];
+
+	let elegida: Jornada | undefined;
+	let fechaMasCercana = '';
+
+	for (const jornada of jornadas) {
+		const pendientes = jornada.partidos.filter((partido) => partido.estado === 'programado');
+		if (pendientes.length === 0) continue;
+		const proxima = pendientes.map((partido) => `${partido.fecha}T${partido.hora}`).sort()[0];
+		if (!fechaMasCercana || proxima < fechaMasCercana) {
+			fechaMasCercana = proxima;
+			elegida = jornada;
+		}
+	}
+
+	return elegida?.partidos.filter((partido) => partido.estado === 'programado') ?? [];
 }
 
 /** Últimos partidos finalizados, del más reciente al más antiguo. */

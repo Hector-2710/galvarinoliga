@@ -1,0 +1,46 @@
+name: CI
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+
+jobs:
+  ci:
+    name: Validar, Lint, Test y Build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "pnpm"
+
+      - name: Instalar dependencias
+        run: pnpm install --frozen-lockfile
+
+      - name: Validar contenido
+        run: pnpm validar
+
+      - name: Lint (Biome)
+        run: pnpm lint
+
+      - name: Typecheck (Astro)
+        run: pnpm check
+
+      - name: Tests unitarios
+        run: pnpm test
+
+      - name: Build estático
+        run: pnpm build
+
+      - name: Smoke test post-build
+        run: pnpm test:smoke
+

@@ -48,6 +48,8 @@ const mensajeSinGoles =
 		: partido.estado === 'pendiente'
 			? 'Pendiente de decisión.'
 			: 'Sin goles registrados.';
+
+const hora = /^\d{1,2}:\d{2}/.test(partido.hora) ? partido.hora.slice(0, 5) : partido.hora;
 ---
 
 <Layout>
@@ -74,7 +76,7 @@ const mensajeSinGoles =
 					<dl class="datos">
 						<div>
 							<dt>Hora</dt>
-							<dd>{partido.hora.slice(0, 5)}</dd>
+							<dd>{hora}</dd>
 						</div>
 						<div>
 							<dt>Cancha</dt>
