@@ -1,0 +1,9 @@
+pre-commit:
+  parallel: true
+  commands:
+    validar:
+      run: pnpm validar
+    lint:
+      glob: "*.{ts,js,mjs,json}"
+      run: pnpm biome check {staged_files}
+

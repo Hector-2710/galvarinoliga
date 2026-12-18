@@ -129,7 +129,8 @@ async function cargar(): Promise<Dataset> {
 		return equipo;
 	};
 
-	const temporadaEntry = temporadasEntries.find((entry) => entry.data.activa) ?? temporadasEntries[0];
+	const temporadaEntry =
+		temporadasEntries.find((entry) => entry.data.activa) ?? temporadasEntries[0];
 	if (!temporadaEntry) {
 		errorContenido('no hay ninguna temporada en src/content/temporadas/');
 	}
@@ -237,9 +238,7 @@ export async function getProximosPartidosDeFecha(): Promise<Partido[]> {
 	for (const jornada of jornadas) {
 		const pendientes = jornada.partidos.filter((partido) => partido.estado === 'programado');
 		if (pendientes.length === 0) continue;
-		const proxima = pendientes
-			.map((partido) => `${partido.fecha}T${partido.hora}`)
-			.sort()[0];
+		const proxima = pendientes.map((partido) => `${partido.fecha}T${partido.hora}`).sort()[0];
 		if (!fechaMasCercana || proxima < fechaMasCercana) {
 			fechaMasCercana = proxima;
 			elegida = jornada;
