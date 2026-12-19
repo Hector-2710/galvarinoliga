@@ -254,7 +254,7 @@ goles:
   - jugador: "Jeffrey Palomera"
     equipo: madegal
     partido: fecha-7-madegal-vs-liceo
-  - jugador: "Marcelo Castro"
+  - jugador: "Jeffrey Palomera"
     equipo: madegal
     partido: fecha-7-madegal-vs-liceo
   - jugador: "Diego Soto"
