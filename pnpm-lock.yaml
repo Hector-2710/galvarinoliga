@@ -22,7 +22,7 @@ importers:
         specifier: ^2.6.11
         version: 2.6.11
       '@emnapi/runtime':
-        specifier: ^1.11.3
+        specifier: ^1.11.0
         version: 1.11.3
       '@vitest/coverage-v8':
         specifier: ^5.1.2
