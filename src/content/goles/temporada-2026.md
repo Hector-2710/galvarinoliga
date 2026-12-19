@@ -247,4 +247,33 @@ goles:
   - jugador: "Eric Medina"
     equipo: san-antonio
     partido: fecha-6-centenario-vs-san-antonio
+  # Fecha 7 — Madegal 5-0 Liceo
+  - jugador: "Jeffrey Palomera"
+    equipo: madegal
+    partido: fecha-7-madegal-vs-liceo
+  - jugador: "Jeffrey Palomera"
+    equipo: madegal
+    partido: fecha-7-madegal-vs-liceo
+  - jugador: "Jeffrey Palomera"
+    equipo: madegal
+    partido: fecha-7-madegal-vs-liceo
+  - jugador: "Diego Soto"
+    equipo: madegal
+    partido: fecha-7-madegal-vs-liceo
+  - jugador: "José Carlos"
+    equipo: madegal
+    partido: fecha-7-madegal-vs-liceo
+  # Fecha 7 — Centenario 2-2 Construcción
+  - jugador: "Claudio Aguayo"
+    equipo: centenario
+    partido: fecha-7-centenario-vs-construccion
+  - jugador: "Ronald Jerez"
+    equipo: centenario
+    partido: fecha-7-centenario-vs-construccion
+  - jugador: "Alejandro Novoa"
+    equipo: construccion
+    partido: fecha-7-centenario-vs-construccion
+  - jugador: "Felipe Calderón"
+    equipo: construccion
+    partido: fecha-7-centenario-vs-construccion
 ---
