@@ -6,7 +6,7 @@
 ![Astro](https://img.shields.io/badge/astro-7.x-BC52EE?logo=astro&logoColor=white)
 ![Biome](https://img.shields.io/badge/lint-biome-60A5FA?logo=biome&logoColor=white)
 
-> Documentación técnica: [Arquitectura y ADRs](docs/arquitectura.md) · [Guía de contribución](CONTRIBUTING.md) · [Seguridad](SECURITY.md)
+> [Guía de contribución](CONTRIBUTING.md) · [Seguridad](SECURITY.md)
 
 The official site of the amateur football league of **Galvarino**, a commune in Chile’s Araucanía Region.
 
@@ -72,7 +72,7 @@ The 2026 season includes:
 
 ## Season 2026
 
-The current championship runs from **25 October 2026** to **27 December 2026**.
+The current championship runs from **1 November 2026** to **3 January 2027**.
 
 ## Support the league
 
@@ -90,4 +90,4 @@ Local businesses can also become **sponsors**. Weekly, hundreds of people check 
 
 ## License
 
-Internal use — Liga de Fútbol de Galvarino. All rights reserved.
+Released under the [MIT License](LICENSE).
