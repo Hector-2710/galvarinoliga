@@ -38,3 +38,6 @@ AGENTS.md
 # SonarQube & Vitest coverage
 coverage/
 .scannerwork/
+
+# mediciones locales de rendimiento
+perf/

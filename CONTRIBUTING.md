@@ -10,8 +10,8 @@
 ## Configuración local
 
 ```bash
-git clone https://github.com/hector/galvarinoligafutbol.git
-cd galvarinoligafutbol
+git clone https://github.com/Hector-2710/galvarinoliga.git
+cd galvarinoliga
 pnpm install
 pnpm dev
 ```
@@ -19,7 +19,7 @@ pnpm dev
 ## Cómo actualizar datos del campeonato
 
 1. Los clubes, temporadas, jornadas y goles están en `src/content/`.
-2. Revisa las convenciones en [`CONTENIDO.md`](CONTENIDO.md) (formato de fechas entre comillas, slugs en minúsculas, estados de partido).
+2. Sigue las convenciones definidas en [`src/content.config.ts`](src/content.config.ts): fechas válidas, slugs en minúsculas y estados `programado`, `finalizado`, `pendiente` o `anulado`.
 3. Antes de hacer commit, valida la integridad de los datos:
 
 ```bash
@@ -36,6 +36,7 @@ pnpm lint      # Revisa estilo y formato con Biome
 pnpm check     # Typecheck de Astro y TypeScript
 pnpm test      # Ejecuta los tests unitarios con Vitest
 pnpm build     # Genera el sitio estático en dist/
+pnpm test:smoke # Verifica las rutas principales sobre el sitio construido
 ```
 
 ## Flujo de Pull Requests

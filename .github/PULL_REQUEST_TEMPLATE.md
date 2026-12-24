@@ -7,4 +7,5 @@
 - [ ] `pnpm check` pasa sin errores
 - [ ] `pnpm test` pasa sin errores
 - [ ] `pnpm build` compila correctamente
+- [ ] `pnpm test:smoke` pasa sin errores
 

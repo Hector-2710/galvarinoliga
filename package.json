@@ -18,6 +18,7 @@
 		"test:watch": "vitest",
 		"test:coverage": "vitest run --coverage --coverage.reporter=lcov --coverage.reporter=text",
 		"test:smoke": "node scripts/smoke.mjs",
+		"perf": "node scripts/perf.mjs",
 		"lint": "biome check .",
 		"format": "biome check --write .",
 		"prepare": "lefthook install"
@@ -31,6 +32,7 @@
 		"@emnapi/runtime": "^1.11.3",
 		"@vitest/coverage-v8": "^5.1.2",
 		"lefthook": "^2.3.3",
+		"playwright": "^1.66.1",
 		"typescript": "^6.0.3",
 		"vitest": "^5.1.2",
 		"wrangler": "^4.173.1",

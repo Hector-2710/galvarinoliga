@@ -260,7 +260,7 @@ goles:
   - jugador: "Diego Soto"
     equipo: madegal
     partido: fecha-7-madegal-vs-liceo
-  - jugador: "José Carlos"
+  - jugador: "José Carlos Díaz"
     equipo: madegal
     partido: fecha-7-madegal-vs-liceo
   # Fecha 7 — Centenario 2-2 Construcción
@@ -276,4 +276,58 @@ goles:
   - jugador: "Felipe Calderón"
     equipo: construccion
     partido: fecha-7-centenario-vs-construccion
+  # Fecha 7 — San Antonio 2-3 Galvarino
+  - jugador: "César Jara"
+    equipo: san-antonio
+    partido: fecha-7-san-antonio-vs-galvarino
+  - jugador: "Johane Cárdenas"
+    equipo: san-antonio
+    partido: fecha-7-san-antonio-vs-galvarino
+  - jugador: "Brayan Jerez"
+    equipo: galvarino
+    partido: fecha-7-san-antonio-vs-galvarino
+  - jugador: "Brayan Jerez"
+    equipo: galvarino
+    partido: fecha-7-san-antonio-vs-galvarino
+  - jugador: "Nelson Bustos"
+    equipo: galvarino
+    partido: fecha-7-san-antonio-vs-galvarino
+  # Fecha 8 — Construcción 1-4 Madegal
+  - jugador: "Rodrigo Sáez"
+    equipo: construccion
+    partido: fecha-8-construccion-vs-madegal
+  - jugador: "Jeffrey Palomera"
+    equipo: madegal
+    partido: fecha-8-construccion-vs-madegal
+  - jugador: "Jeffrey Palomera"
+    equipo: madegal
+    partido: fecha-8-construccion-vs-madegal
+  - jugador: "Jeffrey Palomera"
+    equipo: madegal
+    partido: fecha-8-construccion-vs-madegal
+  - jugador: "Martín Cortés"
+    equipo: madegal
+    partido: fecha-8-construccion-vs-madegal
+  # Fecha 8 — Centenario 1-6 Galvarino
+  - jugador: "Francisco Quintana"
+    equipo: centenario
+    partido: fecha-8-centenario-vs-galvarino
+  - jugador: "Nelson Bustos"
+    equipo: galvarino
+    partido: fecha-8-centenario-vs-galvarino
+  - jugador: "Nelson Bustos"
+    equipo: galvarino
+    partido: fecha-8-centenario-vs-galvarino
+  - jugador: "Nelson Bustos"
+    equipo: galvarino
+    partido: fecha-8-centenario-vs-galvarino
+  - jugador: "Brayan Jerez"
+    equipo: galvarino
+    partido: fecha-8-centenario-vs-galvarino
+  - jugador: "Brayan Jerez"
+    equipo: galvarino
+    partido: fecha-8-centenario-vs-galvarino
+  - jugador: "Camilo Santander"
+    equipo: galvarino
+    partido: fecha-8-centenario-vs-galvarino
 ---
