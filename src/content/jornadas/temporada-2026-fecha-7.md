@@ -24,13 +24,12 @@ partidos:
     goles2: 2
     estado: finalizado
   - slug: fecha-7-san-antonio-vs-galvarino
-    fecha: "2026-12-23"
+    fecha: "2026-12-13"
     hora: "Por confirmar"
     cancha: "Estadio Municipal Galvarino"
     equipo1: san-antonio
     equipo2: galvarino
-    goles1: null
-    goles2: null
-    estado: programado
-    nota: "Se juega el próximo miércoles"
+    goles1: 2
+    goles2: 3
+    estado: finalizado
 ---
