@@ -24,7 +24,7 @@
 		"prepare": "lefthook install"
 	},
 	"dependencies": {
-		"astro": "^7.5.2"
+		"astro": "^7.5.3"
 	},
 	"devDependencies": {
 		"@astrojs/check": "^0.9.12",
@@ -35,7 +35,7 @@
 		"playwright": "^1.66.1",
 		"typescript": "^6.0.3",
 		"vitest": "^5.1.2",
-		"wrangler": "^4.173.1",
+		"wrangler": "^4.177.0",
 		"yaml": "^2.9.1"
 	}
 }
