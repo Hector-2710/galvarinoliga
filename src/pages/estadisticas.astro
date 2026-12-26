@@ -2,6 +2,7 @@
 import Layout from "../layouts/Layout.astro";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
+import ClubLogo from "../components/ClubLogo.astro";
 import { getGoleadores } from "../lib/liga";
 
 const goleadores = await getGoleadores();
@@ -33,12 +34,13 @@ const hayMasGoleadores = goleadores.length > 5;
 										<li class:list={['ranking__fila', { 'ranking__fila--extra': i >= 5 }]}>
 											<span class="ranking__pos">{i + 1}</span>
 											<span class="ranking__jugador">
-												{goleador.jugador}
-												<small>{goleador.equipo.nombre}</small>
+												<span class="ranking__escudo-movil" role="img" aria-label={goleador.equipo.nombre}>
+													<ClubLogo logo={goleador.equipo.logo} size={24} />
+												</span>
+												<span>{goleador.jugador}</span>
 											</span>
-											<span class="ranking__equipo">
-												<i style={`--club: ${goleador.equipo.color_principal}`} aria-hidden="true"></i>
-												{goleador.equipo.nombre}
+											<span class="ranking__equipo" role="img" aria-label={goleador.equipo.nombre}>
+												<ClubLogo logo={goleador.equipo.logo} size={28} />
 											</span>
 											<span class:list={['ranking__goles', { 'ranking__goles--lider': i === 0 }]}>
 												{goleador.goles}
@@ -129,33 +131,22 @@ const hayMasGoleadores = goleadores.length > 5;
 
 	.ranking__jugador {
 		display: flex;
-		flex-direction: column;
-		gap: 2px;
+		align-items: center;
+		gap: var(--spacing-sm);
 		min-width: 0;
 		font-size: 0.95rem;
 		color: var(--color-neutral);
 	}
 
-	.ranking__jugador small {
-		font-size: 0.7rem;
-		text-transform: uppercase;
-		letter-spacing: 0.04em;
-		color: var(--color-secondary);
+	.ranking__escudo-movil {
+		--escudo-size: 24px;
+		display: inline-flex;
 	}
 
 	.ranking__equipo {
+		--escudo-size: 28px;
 		display: none;
 		align-items: center;
-		gap: var(--spacing-sm);
-		font-size: 0.85rem;
-		color: var(--color-secondary);
-	}
-
-	.ranking__equipo i {
-		width: 3px;
-		height: 20px;
-		background: var(--club);
-		border-radius: 2px;
 	}
 
 	.ranking__goles {
@@ -203,16 +194,11 @@ const hayMasGoleadores = goleadores.length > 5;
 			display: block;
 		}
 
-		.ranking__cabecera span:nth-child(3),
-		.ranking__equipo {
-			text-align: left;
-		}
-
 		.ranking__equipo {
 			display: flex;
 		}
 
-		.ranking__jugador small {
+		.ranking__escudo-movil {
 			display: none;
 		}
 
