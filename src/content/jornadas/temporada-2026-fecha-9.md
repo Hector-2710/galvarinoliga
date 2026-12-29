@@ -11,25 +11,25 @@ partidos:
     cancha: "Estadio Municipal Galvarino"
     equipo1: san-antonio
     equipo2: madegal
-    goles1: null
-    goles2: null
-    estado: programado
+    goles1: 0
+    goles2: 2
+    estado: finalizado
   - slug: fecha-9-galvarino-vs-construccion
     fecha: "2026-12-27"
     hora: "18:00"
     cancha: "Estadio Municipal Galvarino"
     equipo1: galvarino
     equipo2: construccion
-    goles1: null
-    goles2: null
-    estado: programado
+    goles1: 1
+    goles2: 2
+    estado: finalizado
   - slug: fecha-9-centenario-vs-liceo
     fecha: "2026-12-27"
     hora: "20:00"
     cancha: "Estadio Municipal Galvarino"
     equipo1: centenario
     equipo2: liceo
-    goles1: null
-    goles2: null
-    estado: programado
+    goles1: 6
+    goles2: 1
+    estado: finalizado
 ---

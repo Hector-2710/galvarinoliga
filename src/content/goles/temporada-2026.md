@@ -330,4 +330,43 @@ goles:
   - jugador: "Camilo Santander"
     equipo: galvarino
     partido: fecha-8-centenario-vs-galvarino
+  # Fecha 9 — Madegal 2-0 San Antonio
+  - jugador: "Jeffrey Palomera"
+    equipo: madegal
+    partido: fecha-9-san-antonio-vs-madegal
+  - jugador: "Jeffrey Palomera"
+    equipo: madegal
+    partido: fecha-9-san-antonio-vs-madegal
+  # Fecha 9 — Construcción 2-1 Galvarino
+  - jugador: "Esteban Martínez"
+    equipo: construccion
+    partido: fecha-9-galvarino-vs-construccion
+  - jugador: "Esteban Martínez"
+    equipo: construccion
+    partido: fecha-9-galvarino-vs-construccion
+  - jugador: "Brayan Jerez"
+    equipo: galvarino
+    partido: fecha-9-galvarino-vs-construccion
+  # Fecha 9 — Centenario 6-1 Liceo
+  - jugador: "Ronald Jerez"
+    equipo: centenario
+    partido: fecha-9-centenario-vs-liceo
+  - jugador: "Ronald Jerez"
+    equipo: centenario
+    partido: fecha-9-centenario-vs-liceo
+  - jugador: "Ronald Jerez"
+    equipo: centenario
+    partido: fecha-9-centenario-vs-liceo
+  - jugador: "Matías Naín"
+    equipo: centenario
+    partido: fecha-9-centenario-vs-liceo
+  - jugador: "Matías Naín"
+    equipo: centenario
+    partido: fecha-9-centenario-vs-liceo
+  - jugador: "Claudio Aguayo"
+    equipo: centenario
+    partido: fecha-9-centenario-vs-liceo
+  - jugador: "Rodrigo Mella"
+    equipo: liceo
+    partido: fecha-9-centenario-vs-liceo
 ---
