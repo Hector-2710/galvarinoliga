@@ -15,7 +15,6 @@ const hayMasGoleadores = goleadores.length > 5;
 		<section class="estadisticas">
 			<div class="container">
 				<h1 class="page-title">Goleadores</h1>
-				<p class="page-subtitle"></p>
 
 				{
 					goleadores.length === 0 ? (
@@ -65,8 +64,12 @@ const hayMasGoleadores = goleadores.length > 5;
 </Layout>
 
 <style>
+	.main-content {
+		min-height: auto;
+	}
+
 	.estadisticas {
-		padding: var(--spacing-xl) 0 var(--spacing-2xl);
+		padding: var(--spacing-xl) 0 0;
 	}
 
 	.page-title {
@@ -76,13 +79,7 @@ const hayMasGoleadores = goleadores.length > 5;
 		line-height: 1;
 		text-transform: uppercase;
 		color: var(--color-neutral);
-	}
-
-	.page-subtitle {
-		margin: var(--spacing-sm) 0 var(--spacing-2xl);
-		font-family: var(--font-body);
-		font-size: 0.95rem;
-		color: var(--color-secondary);
+		margin-bottom: var(--spacing-lg);
 	}
 
 	.vacio {
@@ -209,7 +206,7 @@ const hayMasGoleadores = goleadores.length > 5;
 
 	@media (min-width: 1024px) {
 		.estadisticas {
-			padding: var(--spacing-2xl) 0;
+			padding: var(--spacing-2xl) 0 0;
 		}
 
 		.ranking__goles {
