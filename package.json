@@ -24,11 +24,11 @@
 		"prepare": "lefthook install"
 	},
 	"dependencies": {
-		"astro": "^7.5.3"
+		"astro": "^7.5.4"
 	},
 	"devDependencies": {
 		"@astrojs/check": "^0.9.12",
-		"@biomejs/biome": "^2.6.11",
+		"@biomejs/biome": "^2.6.12",
 		"@emnapi/runtime": "^1.11.3",
 		"@vitest/coverage-v8": "^5.1.2",
 		"lefthook": "^2.3.3",
